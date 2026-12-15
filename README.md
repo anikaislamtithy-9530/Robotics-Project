@@ -1,4 +1,2 @@
 # Robotics-Project
-A voice controlled car.
-Built an automated vehicle capable of executing spoken commands and regulating its environment via temperature sensing.
-Phone voice commands sent over Bluetooth (HC-05) drive the motors; an ultrasonic sensor stops the car within 20 cm of obstacles; a DHT11 sensor logs temperature and humidity.
+Voice-controlled smart car (Arduino Uno). Built a car that executes spoken commands: a phone app converts voice commands to characters sent over Bluetooth (HC-05) to drive the motors. An ultrasonic sensor stops the car within 20 cm of obstacles, and a DHT11 sensor logs temperature and humidity.
